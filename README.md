@@ -449,12 +449,21 @@ cd Rlient
 
 ## 技术文档
 
-| 组件 | 文档 |
-|------|------|
-| Server | [Technical_Documentation.md](Server/Technical_Documentation.md) |
-| User | [Technical_Documentation.md](User/Technical_Documentation.md) |
-| Client (C++) | [Technical_Documentation_CN.md](Client/Technical_Documentation_CN.md) |
-| Rlient (Rust) | [Technical_Documentation_CN.md](Rlient/Technical_Documentation_CN.md) |
+| 组件 | 中文文档 | English |
+|------|----------|---------|
+| Server | [Technical_Documentation_CN.md](Server/Technical_Documentation_CN.md) | [Technical_Documentation_EN.md](Server/Technical_Documentation_EN.md) |
+| User | [Technical_Documentation_CN.md](User/Technical_Documentation_CN.md) | [Technical_Documentation_EN.md](User/Technical_Documentation_EN.md) |
+| Client (C++) | [Technical_Documentation_CN.md](Client/Technical_Documentation_CN.md) | [Technical_Documentation_EN.md](Client/Technical_Documentation_EN.md) |
+| Rlient (Rust) | [Technical_Documentation_CN.md](Rlient/Technical_Documentation_CN.md) | [Technical_Documentation_EN.md](Rlient/Technical_Documentation_EN.md) |
+
+### README 文档
+
+| 组件 | 中文 | English |
+|------|------|---------|
+| Server | [README.md](Server/README.md) | [README_EN.md](Server/README_EN.md) |
+| User | [README.md](User/README.md) | [README_EN.md](User/README_EN.md) |
+| Client (C++) | [README.md](Client/README.md) | [README_EN.md](Client/README_EN.md) |
+| Rlient (Rust) | [README.md](Rlient/README.md) | [README_EN.md](Rlient/README_EN.md) |
 
 ---
 
